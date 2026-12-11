@@ -1,0 +1,12 @@
+{
+  "scenario": "demo-bottleneck",
+  "machine": {
+    "code": "M1",
+    "name": "机台1"
+  },
+  "orders": [
+    { "code": "J1", "processHours": 4, "dueHour": 5, "weight": 1 },
+    { "code": "J2", "processHours": 3, "dueHour": 6, "weight": 5 },
+    { "code": "J3", "processHours": 2, "dueHour": 7, "weight": 1 }
+  ]
+}
