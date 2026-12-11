@@ -1,0 +1,8 @@
+.idea/
+mes-api/target/
+mes-api/src/main/resources/application-local.yml
+mes-agent/.venv/
+mes-agent/**/__pycache__/
+mes-agent/.pytest_cache/
+mes-web/node_modules/
+mes-web/dist/

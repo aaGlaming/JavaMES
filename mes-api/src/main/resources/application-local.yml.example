@@ -1,0 +1,4 @@
+spring:
+  datasource:
+    username: root
+    password: 改成本机密码
